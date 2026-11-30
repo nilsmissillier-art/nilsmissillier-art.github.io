@@ -844,3 +844,59 @@
         0%, 100% { opacity: 1; }
         50%      { opacity: 0.3; }
       }
+
+
+  /* ---------- CV : BLOC DE TÉLÉCHARGEMENT ---------- */
+  .cv-download-card {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;            /* passe à la ligne sur petit écran */
+        gap: 20px;
+        padding: 24px 28px;
+        background-color: #f5f5f5;
+        border: 1px solid #eaeaea;
+        border-radius: 8px;
+        margin-bottom: 20px;
+      }
+  .cv-download-card h3 {
+        border-bottom: none;        /* annule le trait des .section h3 */
+        margin-bottom: 4px;
+        padding-bottom: 0;
+        font-size: 20px;
+      }
+  .cv-download-card p {
+        margin-bottom: 0;
+        color: #777;
+        font-size: 15px;
+      }
+
+  /* Le bouton noir, dans le style du reste du site */
+  .cv-download-btn {
+        display: inline-block;
+        padding: 12px 26px;
+        background-color: #111;
+        color: #fff;
+        text-decoration: none;
+        font-size: 14px;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        border-radius: 30px;
+        transition: background-color 0.2s ease, transform 0.2s ease;
+      }
+  .cv-download-btn:hover {
+        background-color: #444;
+        transform: translateY(-2px);   /* petit soulèvement au survol */
+      }
+
+  /* Aperçu du PDF */
+  .cv-preview {
+        display: block;
+        width: 100%;
+        height: 800px;
+        border: 1px solid #eaeaea;
+        border-radius: 8px;
+      }
+  @media (max-width: 900px) {
+    .cv-preview { height: 500px; }
+  }
