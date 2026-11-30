@@ -71,6 +71,25 @@
           <div class="divider"></div>
         </div>
 
+        <!-- ===== TÉLÉCHARGEMENT DU CV =====
+             Pour mettre ton CV : dépose ton fichier PDF dans le même dossier
+             que cette page et nomme-le exactement "cv-nils-missillier.pdf".
+             (Si tu changes le nom, change-le aussi dans href et src ci-dessous.) -->
+        <div class="section cv-download">
+          <div class="cv-download-card">
+            <div class="cv-download-text">
+              <h3>Mon CV en PDF</h3>
+              <p>Consultez-le ci-dessous ou téléchargez-le.</p>
+            </div>
+            <!-- L'attribut "download" force le téléchargement au lieu d'ouvrir le fichier -->
+            <a href="cv-nils-missillier.pdf" download="CV_Nils_Missillier.pdf" class="cv-download-btn">
+              ⬇ Télécharger le CV
+            </a>
+          </div>
+          <!-- Aperçu du PDF directement dans la page -->
+          <iframe src="cv-nils-missillier.pdf" class="cv-preview" title="Aperçu du CV"></iframe>
+        </div>
+
         <div class="section">
           <h3>Formation Académique</h3>
           <table class="cv-table">
